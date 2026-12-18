@@ -44,7 +44,7 @@ class Ramaridho:
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ramaridho2985&repo=tiktok-agent-skill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fe2c55&icon_color=25f4ee" alt="tiktok-agent-skill">
 </a>
 
-| | |
+| Fitur | Yang dilakukan |
 |---|---|
 | 🎯 **Hook dengan skor** | `hookscore.py` menilai hook dan mengenali 28 formula EN/ID |
 | 📈 **Analitik sungguhan** | Membaca export TikTok Studio dan menunjukkan detik penonton pergi |
@@ -54,7 +54,7 @@ class Ramaridho:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ramaridho2985&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fe2c55&icon_color=25f4ee" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ramaridho2985&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fe2c55&icon_color=25f4ee" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramaridho2985&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fe2c55" alt="Top languages">
 </p>
 <p align="center">
